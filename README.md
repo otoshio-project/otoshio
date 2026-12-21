@@ -14,6 +14,10 @@
 </p>
 
 <p align="center">
+  English | <a href="README.ru.md">Русский</a>
+</p>
+
+<p align="center">
   <img src="https://img.shields.io/badge/Status-Planning-2FB7AD" alt="Project status: Planning">
   <img src="https://img.shields.io/badge/Platform-Windows%20%7C%20Android-0E2A36" alt="Planned platforms">
 </p>
